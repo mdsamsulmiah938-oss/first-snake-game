@@ -1,0 +1,94 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #333;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.phone-container {
+    background-color: #1a2a4d;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5), inset 0 0 15px rgba(0,0,0,0.5);
+    border: 3px solid #000;
+}
+
+.screen {
+    background-color: #9dac86;
+    border: 2px solid #111;
+    border-radius: 5px;
+    width: 320px;
+    height: 480px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #30392b;
+    font-weight: bold;
+    font-size: 16px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #30392b;
+}
+
+#score {
+    background-color: #8a9973;
+    padding: 2px 8px;
+    border-radius: 3px;
+}
+
+#game-board {
+    width: 100%;
+    /* Game board is a square, so height is same as width */
+    height: 290px;
+    background-color: #9dac86;
+    border: 2px solid #30392b;
+    display: grid;
+    grid-template-columns: repeat(20, 1fr);
+    grid-template-rows: repeat(20, 1fr);
+}
+
+.snake {
+    background-color: #30392b;
+    border: 1px solid #9dac86;
+    box-sizing: border-box;
+}
+
+.food {
+    background-color: #30392b;
+}
+
+.footer {
+    text-align: center;
+    padding-top: 10px;
+}
+
+.brand-name {
+    font-size: 24px;
+    font-weight: bold;
+    color: #30392b;
+    letter-spacing: 2px;
+}
+
+#game-over {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #30392b;
+    background-color: #9dac86;
+    padding: 20px;
+    border: 2px solid #30392b;
+    font-size: 24px;
+    text-align: center;
+    display: none; 
+}
